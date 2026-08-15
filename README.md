@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Nalain Abbas
 
-<!--
-**nalain-dev/nalain-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Web Developer  
+🌱 Currently learning HTML, CSS & JavaScript  
+🚀 Building projects and improving my coding skills  
+📚 Always learning something new
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- VS Code
+
+## 📂 My Projects
+
+I'm currently building and uploading my practice projects while learning web development.
+
+## 🎯 My Goal
+
+To become a skilled Web Developer and build modern, responsive websites.
+
+---
+
+⭐ Thanks for visiting my profile!
